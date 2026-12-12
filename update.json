@@ -1,1 +1,1 @@
-{"versionCode": 8, "versionName": "1.7", "notes": "· 분석 버블이 둥둥 떠다니고, 누르면 말랑하게 눌려요\n· 글씨체를 둥근 나눔스퀘어라운드로 바꿨어요\n· 전체 색을 더 밝고 산뜻하게, 버튼은 파란색으로\n· 홈 지출 카드에 은은한 그라데이션", "apk": "https://raw.githubusercontent.com/ds3crf/naman-gagyebu/main/apk/naman-gagyebu-1.7.apk"}
+{"versionCode": 9, "versionName": "1.8", "notes": "· 홈 화면 새 디자인: 파랑-보라 그라데이션 지출 카드, 시간대별 인사\n· 오늘·이번 주·하루 평균 한눈에\n· 최근 7일 막대 그래프, 많이 쓴 곳 TOP 카드\n· 분석 버블이 '애니메이션 효과 끄기' 설정에서도 움직이도록 수정", "apk": "https://raw.githubusercontent.com/ds3crf/naman-gagyebu/main/apk/naman-gagyebu-1.8.apk"}
