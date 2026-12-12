@@ -1,6 +1,1 @@
-{
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "· 홈 화면 위젯을 새로 디자인했어요: 최근 7일 막대그래프, 지난달 비교, 남은 날짜(D-day), 확인 대기 배지\n· 예산을 넘으면 막대가 빨간색으로 바뀌어요",
-  "apk": "https://raw.githubusercontent.com/ds3crf/naman-gagyebu/main/apk/naman-gagyebu-1.4.apk"
-}
+{"versionCode": 6, "versionName": "1.5", "notes": "· 분석 화면을 새로 디자인했어요: 많이 쓴 항목일수록 커지는 버블 차트\n· '지난달과 비교'로 늘어난 항목(빨강)·줄어든 항목(초록)을 한눈에\n· 버블을 누르면 그 항목 내역만 보여요", "apk": "https://raw.githubusercontent.com/ds3crf/naman-gagyebu/main/apk/naman-gagyebu-1.5.apk"}
