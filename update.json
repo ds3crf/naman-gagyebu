@@ -1,1 +1,1 @@
-{"versionCode": 7, "versionName": "1.6", "notes": "· 사용처·메모 오른쪽 ⓧ로 한 번에 지우기\n· 결제수단을 신용카드·체크카드·계좌이체·현금 4가지로 정리 (기존 카드 이름은 메모로 옮겨져요)\n· 신용카드 할부 선택 → 매달 나눠서 지출로 자동 반영\n· 결제 알림에 'N개월'이 있으면 할부로 자동 인식", "apk": "https://raw.githubusercontent.com/ds3crf/naman-gagyebu/main/apk/naman-gagyebu-1.6.apk"}
+{"versionCode": 8, "versionName": "1.7", "notes": "· 분석 버블이 둥둥 떠다니고, 누르면 말랑하게 눌려요\n· 글씨체를 둥근 나눔스퀘어라운드로 바꿨어요\n· 전체 색을 더 밝고 산뜻하게, 버튼은 파란색으로\n· 홈 지출 카드에 은은한 그라데이션", "apk": "https://raw.githubusercontent.com/ds3crf/naman-gagyebu/main/apk/naman-gagyebu-1.7.apk"}
