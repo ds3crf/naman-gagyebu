@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "notes": "앱 안에서 바로 업데이트하는 기능이 생겼어요.",
-  "apk": "https://raw.githubusercontent.com/ds3crf/naman-gagyebu/main/apk/naman-gagyebu-1.1.apk"
+  "versionCode": 3,
+  "versionName": "1.2",
+  "notes": "· 자동 저축·투자를 고정지출처럼 추가·수정·삭제할 수 있어요 (미국장 개장일·매일·매달)\n· NH농협카드 등 카드 결제 문자도 읽어요\n· 앱 아이콘이 새로 바뀌었어요",
+  "apk": "https://raw.githubusercontent.com/ds3crf/naman-gagyebu/main/apk/naman-gagyebu-1.2.apk"
 }
