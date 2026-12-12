@@ -1,1 +1,1 @@
-{"versionCode": 6, "versionName": "1.5", "notes": "· 분석 화면을 새로 디자인했어요: 많이 쓴 항목일수록 커지는 버블 차트\n· '지난달과 비교'로 늘어난 항목(빨강)·줄어든 항목(초록)을 한눈에\n· 버블을 누르면 그 항목 내역만 보여요", "apk": "https://raw.githubusercontent.com/ds3crf/naman-gagyebu/main/apk/naman-gagyebu-1.5.apk"}
+{"versionCode": 7, "versionName": "1.6", "notes": "· 사용처·메모 오른쪽 ⓧ로 한 번에 지우기\n· 결제수단을 신용카드·체크카드·계좌이체·현금 4가지로 정리 (기존 카드 이름은 메모로 옮겨져요)\n· 신용카드 할부 선택 → 매달 나눠서 지출로 자동 반영\n· 결제 알림에 'N개월'이 있으면 할부로 자동 인식", "apk": "https://raw.githubusercontent.com/ds3crf/naman-gagyebu/main/apk/naman-gagyebu-1.6.apk"}
